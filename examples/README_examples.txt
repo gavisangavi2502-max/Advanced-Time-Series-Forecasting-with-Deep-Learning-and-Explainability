@@ -1,0 +1,1 @@
+Place saved checkpoints and outputs here after training. This folder is included in the zip as a placeholder.

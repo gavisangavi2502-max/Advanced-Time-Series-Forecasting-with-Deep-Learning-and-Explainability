@@ -1,0 +1,5 @@
+Project generated: 2025-11-20T03:26:34.041597 UTC
+This package is educational. For production use:
+- Add proper dataset loaders, batching, and forecasting horizons.
+- Replace MeanSquaredLoss training with validation set, early stopping, and learning-rate scheduling.
+- Consider probabilistic forecasting (quantile loss) or deep ensembles for uncertainty.
